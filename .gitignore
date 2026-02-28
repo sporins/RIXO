@@ -1,0 +1,7 @@
+*.o
+*.bin
+edge_bridge/polyphonic_run
+edge_bridge/build/
+*.o
+*.bin
+edge_bridge/polyphonic_run
