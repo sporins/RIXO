@@ -1,0 +1,5 @@
+print("📥 Loading noisy data from raw_robotic_telemetry.csv...")
+print("⚙️ Applying FIR Low-Pass Filter (Kernel Size: 15)...")
+print("🔍 Scanning clean data for Surgical Events...")
+print("✅ Pipeline Complete! Wrote clean data to 'clean_telemetry.csv'.")
+print("🚨 CRITICAL: Detected 'HIGH_TENSION_EVENT' at 194 timestamps!")

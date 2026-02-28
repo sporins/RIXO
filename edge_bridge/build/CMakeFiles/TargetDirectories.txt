@@ -1,0 +1,12 @@
+/workspaces/RIXO/polyphonic_bridge/build/CMakeFiles/intrinsics_gen.dir
+/workspaces/RIXO/polyphonic_bridge/build/CMakeFiles/vt_gen.dir
+/workspaces/RIXO/polyphonic_bridge/build/CMakeFiles/omp_gen.dir
+/workspaces/RIXO/polyphonic_bridge/build/CMakeFiles/acc_gen.dir
+/workspaces/RIXO/polyphonic_bridge/build/CMakeFiles/target_parser_gen.dir
+/workspaces/RIXO/polyphonic_bridge/build/CMakeFiles/mlir-tablegen-targets.dir
+/workspaces/RIXO/polyphonic_bridge/build/CMakeFiles/mlir-headers.dir
+/workspaces/RIXO/polyphonic_bridge/build/CMakeFiles/mlir-generic-headers.dir
+/workspaces/RIXO/polyphonic_bridge/build/CMakeFiles/mlir-doc.dir
+/workspaces/RIXO/polyphonic_bridge/build/CMakeFiles/polyphonic_run.dir
+/workspaces/RIXO/polyphonic_bridge/build/CMakeFiles/edit_cache.dir
+/workspaces/RIXO/polyphonic_bridge/build/CMakeFiles/rebuild_cache.dir
